@@ -1,0 +1,14 @@
+1. 
+	git checkout -b <new-branch-name>
+	
+2. 
+	git pull
+	
+3. 
+	Staging Area
+
+4. 
+	A] Git pull main for the latest update to branch then bring the branch bugfix/missing-button to working directory
+	B] Add button.js to the staged area and commit it to branch
+	C] Checks out main branch and pulls latest, bringing the button change fix to main explicitly creating a history object of the merge. 
+	D] Push changes to remote
